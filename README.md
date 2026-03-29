@@ -1,0 +1,3 @@
+# HeatingControl
+
+Initial repository setup.
